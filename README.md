@@ -2,7 +2,7 @@
 
 **Analysis of a Boston switchback experiment (126 three-hour windows, both wait-time policies) to answer one question: do the cost savings of a 5-minute wait justify the riders it loses?**
 
-MSc Business Analytics coursework (Bayes Business School, City, University of London). Analysis and write-up are the group's; the dataset is not redistributed (see [`data/README.md`](data/README.md)).
+MSc Business Analytics coursework . Analysis and write-up are the group's; the dataset is not redistributed (see [`data/README.md`](data/README.md)).
 
 ---
 
@@ -130,8 +130,3 @@ jupyter lab notebook/Uber_analysis.ipynb
 
 The raw workbook is not in this repository — see [`data/README.md`](data/README.md).
 
-## Credits
-
-Group coursework for the MSc Business Analytics programme, Bayes Business School (City, University of London). The Express POOL case and dataset come from the course material.
-
-*Maintainer's note: add one line here stating your own contribution before publishing.*
