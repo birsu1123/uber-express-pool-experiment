@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Data — raw course data is NOT published; only data/README.md is tracked
+data/*.xlsx
+data/*.csv
+!data/README.md
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Model / export artefacts
+model.png
+*.h5
+*.keras
+*_files/
